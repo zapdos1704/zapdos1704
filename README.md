@@ -1,41 +1,44 @@
-# Hola, soy [Tu nombre] 👋
+# Hola, soy Edgar Cortés
 
-**Ingeniero de Software** · [Ciudad, México]
+Estudiante de Ingeniería en Sistemas Computacionales en el Instituto Tecnológico de Jiquilpan (TecNM). Disfruto trabajar en equipo para llevar una idea desde el circuito hasta la pantalla de quien la usa.
 
-Desarrollo aplicaciones, sistemas embebidos e inteligencia artificial aplicada. Me gusta construir soluciones completas, desde el hardware hasta la app y el panel web.
+Zamora de Hidalgo, Michoacán, México
 
-[LinkedIn](www.linkedin.com/in/edgar-c-4a02b4306) · [Portafolio](https://edgarcortes04.vercel.app/) · [correo@ejemplo.com](mailto:[edgarcortesres0408@gmail.com])
+[Portafolio](https://edgarcortes04.vercel.app) · [LinkedIn](https://www.linkedin.com/in/edgar-c-4a02b4306) · [Correo](mailto:edgarcortesres0408@gmail.com)
 
----
+## Proyecto principal: RutaLimpia
 
-## Proyectos destacados
+Sistema que avisa a los vecinos de Sahuayo, Michoacán, cuándo pasa el camión de la basura y le muestra al municipio su flota en vivo. Lo desarrollamos cinco estudiantes de Sistemas, Administración y Arquitectura. Ya opera y fue validado en campo.
 
-### [RutaLimpia](https://github.com/[tuusuario]/rutalimpia)
-Sistema con app móvil y panel web, desarrollado en equipo. Ya está en operación y sus pruebas en campo fueron validadas.
-`[Tecnología 1]` `[Tecnología 2]` `[Tecnología 3]`
+| Parte | Qué hay | Código |
+| --- | --- | --- |
+| Panel municipal y sitio web | Mapa en vivo, rutas, horarios, campañas, incidencias y quejas | [RutaLimpia](https://github.com/zapdos1704/RutaLimpia) |
+| Servidor y dispositivo | NestJS, puente MQTT y programas del ESP32 con GPS y red celular | [rutalimpia](https://github.com/Shooukoo/rutalimpia), en la cuenta de un compañero |
 
-### [Dispositivo de navegación para camioneros](https://github.com/[tuusuario]/[nombre-repo])
-Dispositivo con ESP32 y pantalla táctil TFT de 2.4" que le muestra al conductor el tramo de ruta a seguir, con interfaz tipo web y actualización continua.
-`ESP32` `C/C++` `TFT ILI9341`
+**Mi aportación:** el panel y el sitio web, la comunicación MQTT y la telemetría del servidor, y el dispositivo del camión.
 
-### [Asistente inteligente de compras](https://github.com/[tuusuario]/[nombre-repo])
-Asistente con IA que recomienda productos adaptados a cada usuario.
-`[Python]` `[Librerías de IA]`
+[Ver el sitio](https://www.rutalimpia.online) · [Probar el panel con datos de ejemplo](https://www.rutalimpia.online/demo/page-4.html)
 
----
+## Otros proyectos en equipo
 
-## Tecnologías
+| Proyecto | De qué trata | Mi aportación | Tecnologías |
+| --- | --- | --- | --- |
+| [Asistente de compras](https://github.com/ToVwX/AsistenteCompras) | Varios agentes de IA que buscan, comparan y recomiendan periféricos | Interfaz, inicio de sesión, voz, búsqueda en internet y despliegue | Python, FastAPI, LangChain, MCP, Supabase |
+| [Juego del Tec](https://github.com/on950/Tec) | Juego en Unity que recorre los edificios del Tecnológico | Interiores: auditorio, biblioteca, edificio administrativo y salones | Unity, C# |
+| [Dulcería](https://github.com/sidral24/Dulceria) | Base de datos para producir y vender dulces | Modelado, colecciones con validación, funciones y procedimientos | MongoDB, PostgreSQL |
 
-**Lenguajes:** C/C++, [Python, JavaScript]
-**Web y móvil:** [React, Flutter, Node.js]
-**Embebidos:** ESP32, pantallas TFT, [sensores, GPS]
-**IA:** sistemas de recomendación, [librerías]
-**Bases de datos:** [MySQL, PostgreSQL, Firebase]
-**Herramientas:** Git, [Docker]
+## Proyectos escolares
 
----
+| Proyecto | De qué trata | Tecnologías |
+| --- | --- | --- |
+| [Compilador](https://github.com/zapdos1704/backup) | Analizador léxico y sintáctico LL(1) con editor propio | Java, Swing |
+| [Ejercicios de JavaScript](https://github.com/zapdos1704/Javascript) | Fundamentos, funciones, recursividad y matrices | JavaScript |
 
-## Actualmente
+## Tecnologías que uso en estos proyectos
 
-- Trabajando en [proyecto actual]
-- Aprendiendo [tecnología]
+- **Lenguajes:** TypeScript, JavaScript, Python, C/C++, Java, SQL
+- **Servidor:** NestJS, FastAPI, MQTT
+- **Web:** Vue 3, Vite, MapLibre
+- **Datos:** PostgreSQL (Supabase), MongoDB
+- **Hardware:** ESP32, GPS, módulos de red celular
+- **Herramientas:** Git, Docker
